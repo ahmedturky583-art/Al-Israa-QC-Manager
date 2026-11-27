@@ -1,13 +1,15 @@
 {
   "name": "Al-Israa QC Manager",
-  "short_name": "Al-Israa QC",
+  "short_name": "Israa QC",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f3f6fb",
-  "theme_color": "#12345b",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#102b4c",
+  "description": "نظام ضبط الجودة الداخلي لمختبر الإسراء",
   "icons": [
     {
       "src": "assets/icon-192.png",
